@@ -1,0 +1,148 @@
+"program","result","odds_ratio","low","high","pct_nights_full_2024","pct_nights_full_2025","days_2024","days_2025"
+"Seaton House - Annex Harm Reduction & Managed Alcohol Program","Full less often",0.032,0.012,0.089,69.1,0.3,366,365
+"Na-Me-Res (Native Men's Residence)","Full less often",0.034,0.014,0.086,89.6,19.7,366,365
+"HFS - Willowdale - Building B - Refugee Women","Full less often",0.07,0.024,0.202,99.7,61.6,366,365
+"COSTI Reception Ctr CITY Program - Top Bunk","Full less often",0.075,0.026,0.217,99.7,55.1,294,365
+"Fred Victor The Phoenix Women's 24/7 Drop-In","Full less often",0.079,0.035,0.178,76.5,9,366,365
+"Sojourn House Bedded Program","Full less often",0.089,0.033,0.238,98.4,64.7,366,365
+"Turning Point Youth Services Shelter","Full less often",0.129,0.05,0.332,94.8,63.6,366,365
+"Fife-Sherbourne Transitional Program","Full less often",0.153,0.062,0.376,62.8,33.4,366,365
+"COSTI Reception Centre CITY Program","Full less often",0.19,0.079,0.459,92.1,54,366,365
+"Na-Me-Res (Native Men's Residence) - Top Bunk","Full less often",0.21,0.056,0.789,19.4,11.2,31,365
+"HFS - Willowdale - Building A - Refugee Men","Full less often",0.213,0.086,0.529,98.1,74.8,366,365
+"Friends of Ruby - Transitional Housing","Full less often",0.218,0.077,0.612,27.6,12.1,366,365
+"Homes First Society- Kennedy Shelter Women's Program","Full less often",0.22,0.07,0.697,98.9,95.6,366,365
+"Homes First Society - Metro - Refugee Singles","Full less often",0.23,0.076,0.695,99.2,80.3,366,365
+"COSTI - Hotel Program - Dixon (Refugee Families)","Full less often",0.237,0.107,0.529,81.7,47.1,366,365
+"COSTI - Hotel Program - Dixon (Refugee Singles)","Full less often",0.252,0.065,0.976,100,92.3,366,365
+"Junction Place","Full less often",0.27,0.082,0.884,99.5,95.9,366,365
+"Street Haven - Emergency Hostel","Full less often",0.278,0.092,0.837,99.2,93.7,366,365
+"YWCA Davenport - Youth","Full less often",0.279,0.126,0.616,91.5,60.5,366,365
+"Seaton House - Infirmary Bedded Program","Full less often",0.286,0.115,0.714,37.7,15.6,366,365
+"Seaton House Hostel Response Program","Full less often",0.293,0.107,0.806,98.1,93.4,366,365
+"St. Felix Centre 69 Fraser Respite","Full less often",0.296,0.109,0.801,98.4,92.3,366,365
+"Fred Victor Winter Respite - BLC - TTC Surge Site","No clear change",0.298,0.055,1.626,0,1.9,1,52
+"YouthLink Emergency Program","Full less often",0.303,0.118,0.78,94,84.4,366,365
+"TSSS Recovery Program","Full less often",0.31,0.115,0.835,97.9,86.1,331,158
+"Eva's Satellite - Kingston Road","Full less often",0.324,0.119,0.883,94.3,76,366,121
+"YouthLink Transitional Program","No clear change",0.326,0.067,1.584,4.1,0,366,365
+"Horizons for Youth","Full less often",0.328,0.147,0.732,87.4,64.4,366,365
+"Native Child & Family Services Toronto","No clear change",0.331,0.068,1.618,0.8,0,366,365
+"Niizhoodenh Mshiikenhik - Twin Turtles","No clear change",0.332,0.1,1.103,14.5,1.1,366,365
+"Fred Victor Transition to Housing Bedded Program","No clear change",0.334,0.1,1.113,16.7,5.5,366,365
+"YWCA - Youth Shelter","Full less often",0.346,0.143,0.839,96.7,84.1,366,365
+"Nellie's Women's Shelter","No clear change",0.355,0.123,1.02,99.2,94.8,366,365
+"Kennedy House Youth Shelter Bedded Program","Full less often",0.363,0.137,0.964,97.5,89.3,366,365
+"Street Haven Hotel Program","No clear change",0.367,0.082,1.639,100,98.9,366,365
+"Eva's Place","Full less often",0.369,0.171,0.796,86.1,57.3,366,365
+"545 Lake Shore Blvd W. Women","Full less often",0.371,0.149,0.921,97.3,89.3,366,365
+"HFS - Willowdale - Refugee Women - Building B - ASP","No clear change",0.379,0.128,1.124,94.8,56.5,349,85
+"Covenant House -  Transitional Safe Beds for women","Full less often",0.38,0.163,0.888,46.5,31.9,314,285
+"Salvation Army - Evangeline Residence - Women's Ministry","Full less often",0.383,0.147,0.999,97.8,89.3,366,365
+"Homes First Society - Scarborough Shelter","Full less often",0.383,0.151,0.967,96.7,90.7,366,365
+"Romero - Edna Lane House Transitional Shelter","No clear change",0.389,0.109,1.381,88,71.8,75,365
+"Society of Saint Vincent de Paul - Mary's Home - Top Bunk","No clear change",0.396,0.086,1.83,100,97.1,98,209
+"Salvation Army - New Hope - Men's Hostel","No clear change",0.4,0.127,1.263,99.2,97,366,365
+"Scott Mission - Respite","No clear change",0.411,0.131,1.293,98.9,96.4,366,365
+"TSSS - Warming Centre - Cecil Community Centre","No clear change",0.412,0.1,1.694,66.7,38.5,15,13
+"Covenant House Residence","Full less often",0.428,0.196,0.933,83.9,64.1,366,365
+"Salvation Army - Gateway - Men's Hostel","No clear change",0.43,0.099,1.864,100,99.5,366,365
+"Margaret's 21 Park Rd. Respite","No clear change",0.431,0.161,1.159,97.3,93.4,366,365
+"Sojourn House - Refugee Family Hotel Program","No clear change",0.437,0.143,1.332,25.4,20,366,365
+"Homes First Society - Pacewood","No clear change",0.438,0.155,1.235,97.3,86,366,365
+"TSSS Etobicoke Hotel Program","No clear change",0.441,0.194,1,92.6,79.5,366,365
+"Streets to Homes Bedded Program","No clear change",0.446,0.194,1.021,30.6,23.8,366,365
+"Family Residence - Main Program","No clear change",0.447,0.164,1.215,98.6,94.8,366,365
+"Dixon Hall - Heyworth House - Top Bunk","No clear change",0.455,0.119,1.733,97.6,84.6,84,156
+"Robertson House - Main Program","No clear change",0.455,0.177,1.172,92.9,91,366,365
+"Fred Victor 1A Strachan Ave Respite","Full less often",0.456,0.213,0.974,69.7,45.2,366,365
+"Fred Victor T2H Bedded Program","Full less often",0.456,0.208,1,73.5,58.6,366,365
+"YWCA Davenport - Adult","No clear change",0.462,0.191,1.122,96.7,81.9,366,365
+"Good Shepherd Centre - Top Bunk","No clear change",0.469,0.149,1.483,83.4,93.5,302,217
+"SA Scarborough Hotel - Men's Program","No clear change",0.472,0.142,1.573,98.4,98.6,366,365
+"Eva's Phoenix","No clear change",0.484,0.226,1.039,53,32.3,366,365
+"YWCA - Adult Women Shelter","No clear change",0.493,0.174,1.392,98.4,94.5,366,365
+"TSSS North York West Hotel - South - Couples","No clear change",0.495,0.178,1.379,96.4,95.6,366,365
+"Good Shepherd Centre West End Hotel - Men's Program","No clear change",0.5,0.146,1.714,98.9,97.8,366,365
+"Homes First Society - Placer Mixed Adult Program","No clear change",0.51,0.205,1.272,96.7,93.4,366,365
+"Scarborough Women's Shelter - Milner","No clear change",0.516,0.2,1.332,97,92.6,366,365
+"Good Shepherd - D.A.R.E.","No clear change",0.516,0.225,1.185,25.1,12.3,366,365
+"Dixon Hall - Schoolhouse","No clear change",0.517,0.131,2.039,99.5,99,366,303
+"Salvation Army - Florence Booth - Hotel 400 - Women","No clear change",0.521,0.128,2.124,99.7,99.2,366,365
+"Dixon Hall - 354 George","No clear change",0.522,0.188,1.453,98.6,96.4,366,365
+"St.Vincent De Paul - Amelie House - Women's Shelter","No clear change",0.524,0.155,1.77,98.9,98.4,366,365
+"Cornerstone Place","No clear change",0.526,0.112,2.46,100,98.4,366,365
+"CHT Thrive Transitional shelter for refugee youth","No clear change",0.527,0.143,1.951,53.8,60,26,365
+"Womens' Residence - Main Program","No clear change",0.534,0.223,1.278,96.2,91.8,366,365
+"Salvation Army - Islington Seniors' Shelter Women's Program","No clear change",0.549,0.19,1.586,98.4,94,366,365
+"Fred Victor Winter Respite - BLC","No clear change",0.551,0.18,1.683,36,18,86,111
+"Society of Saint Vincent de Paul - Elisa House - Top Bunk","No clear change",0.584,0.117,2.922,100,99.7,98,365
+"Dixon Hall Winter Respite - BLC","No clear change",0.591,0.19,1.842,46.2,27.1,93,96
+"COSTI Uptown Hotel - Women's Program","No clear change",0.594,0.106,3.317,100,100,107,94
+"Covenant House Residence - Winter Respite","No clear change",0.597,0.231,1.544,66.9,56.6,166,182
+"Progress Shelter","No clear change",0.597,0.242,1.475,95.9,94,366,365
+"Seaton House - ASP","No clear change",0.6,0.119,3.011,0,33.3,2,9
+"TSSS North York West Hotel Program - Mixed Adult","No clear change",0.606,0.236,1.556,95.6,94.5,366,365
+"Fred Victor Warming Centre - Elizabeth","No clear change",0.607,0.203,1.814,46.9,44.7,130,103
+"St.Vincent De Paul - Mary's Home - Emergency Shelter","No clear change",0.613,0.174,2.153,99.2,98.9,366,365
+"Sistering Overnight Women's Program","No clear change",0.614,0.232,1.623,95.6,87.4,366,365
+"545 Lake Shore Blvd W. Men","No clear change",0.617,0.226,1.683,98.4,97.3,366,365
+"Christie Ossington Warming Centre - Spadina Rd","No clear change",0.632,0.216,1.85,48.6,42.4,111,139
+"Warden Woods 705 Progress Ave Respite","No clear change",0.637,0.182,2.235,98.9,98.3,366,175
+"Sojourn House Transitional Housing Program","No clear change",0.647,0.29,1.44,54.4,49.6,366,365
+"Toronto Community Hostel (Refugee Singles)","No clear change",0.651,0.23,1.842,95.4,91.7,366,324
+"TSSS Scarborough Hotel 4 - Family Program","No clear change",0.656,0.197,2.184,90.7,92.1,366,89
+"Salvation Army - Maxwell Meighen - Men's Hostel","No clear change",0.658,0.291,1.492,90.2,86.6,366,365
+"Red Door - Family Shelter","No clear change",0.664,0.296,1.492,88.8,79.7,366,365
+"545 Lake Shore Blvd W. Couples","No clear change",0.666,0.301,1.473,65.8,57,366,365
+"YMCA Sprott House","No clear change",0.669,0.237,1.886,97.5,87.7,366,365
+"Salvation Army - Islington Seniors' Shelter Men's Program","No clear change",0.671,0.241,1.866,98.1,96.4,366,365
+"Fred Victor Warming Centre - Metro Hall","No clear change",0.676,0.186,2.465,63.6,67,11,100
+"St. Simon's Clubbe House","No clear change",0.677,0.126,3.639,100,100,366,365
+"Salvation Army - New Hope - Hotel 400 - Men","No clear change",0.679,0.156,2.962,99.7,99.7,366,365
+"Christie Ossington Men's Hostel","No clear change",0.688,0.215,2.201,99,98.1,290,365
+"Sagatay","No clear change",0.694,0.314,1.533,51.9,45.8,366,365
+"Dixon Hall - Heyworth House","No clear change",0.696,0.265,1.825,97.3,94.8,366,365
+"St.Vincent De Paul - Elisa House","No clear change",0.717,0.136,3.781,100,100,366,365
+"Scott Mission - Men's Ministry Overnight Program","No clear change",0.734,0.14,3.854,100,100,366,365
+"Seaton House - Fourth Floor Program","No clear change",0.76,0.344,1.68,88.3,84.4,366,365
+"Friends of Ruby - Emergency Housing","No clear change",0.769,0.312,1.891,77.9,81.1,366,365
+"Fife House Denison Program","No clear change",0.78,0.151,4.036,100,100,366,365
+"Toronto Community Hostel (Refugee Families)","No clear change",0.795,0.22,2.875,94.5,98.1,366,316
+"Dixon Hall Warming Centre - Jimmie Simpson","No clear change",0.796,0.154,4.109,0,54.5,1,22
+"Christie Ossington Men's Hostel South","No clear change",0.8,0.262,2.44,98.1,97.8,366,365
+"COSTI Uptown Hotel Family Program","No clear change",0.807,0.348,1.87,92.3,91.2,366,365
+"Christie Refugee Welcome Centre - Settlement and Support","No clear change",0.812,0.298,2.209,95.1,89.6,366,365
+"Dixon Hall Warming Centre - Willowdale","No clear change",0.858,0.29,2.538,41.8,53.1,91,130
+"Fred Victor Bethlehem United Program","No clear change",0.883,0.363,2.148,86.1,90.7,366,365
+"HFS - Lawrence East Shelter","No clear change",0.889,0.352,2.245,96.4,95.9,366,365
+"St.Vincent De Paul - St. Clare's Residence - Transitional Housing","No clear change",0.925,0.232,3.678,99.5,99.7,366,365
+"Seaton House Winter Program","No clear change",0.937,0.386,2.272,86.2,79.9,355,279
+"Good Shepherd - Emergency/Resettlement","No clear change",0.945,0.27,3.301,98.4,99.2,366,365
+"CONC Etobicoke Hotel Program - Mixed Adult","No clear change",0.967,0.203,4.604,99.7,100,366,365
+"Homes First Society - 4117 Lawrence Ave East - ASP","No clear change",0.976,0.206,4.631,0,79,1,62
+"TSSS North York West Hotel - North - Couples","No clear change",0.985,0.361,2.69,94.3,92.3,366,365
+"Fred Victor Women's Hostel Program","No clear change",0.986,0.369,2.636,91.5,93.4,366,365
+"Canadian Red Cross - Hotel Program - Eglinton (Refugee Singles)","No clear change",0.992,0.317,3.11,92.7,97.8,259,180
+"TSSS North York West Hotel - North - Mixed Adult","No clear change",1.011,0.452,2.261,81.1,80.5,366,365
+"Birkdale Residence - Bedded Program","No clear change",1.051,0.472,2.344,81.7,81.9,366,365
+"TSSS Downtown Hotel Women's Program","No clear change",1.058,0.442,2.53,7.7,13.2,366,365
+"HFS Scarborough Hotel Program - Mixed Adult","No clear change",1.063,0.326,3.466,98.6,99.3,366,295
+"Dixon Hall 351 Lake Shore Blvd E. Respite","No clear change",1.084,0.454,2.593,93.2,94.8,366,365
+"Fred Victor Uptown Hotel Program","No clear change",1.088,0.451,2.625,94.3,95.6,366,365
+"Canadian Red Cross - Hotel Program - Eglinton (Refugee Families)","No clear change",1.095,0.399,3.007,77.9,88.9,258,180
+"Youth without Shelter Emergency Shelter Program","No clear change",1.102,0.479,2.535,77.3,85.8,366,365
+"HFS - Willowdale - Refugee Men - Building A - ASP","No clear change",1.112,0.267,4.627,96.2,100,345,33
+"Fort York SRO Units Program","No clear change",1.148,0.441,2.99,84.4,95.3,366,365
+"COSTI Uptown Hotel COVID-19 - Family Program","No clear change",1.176,0.45,3.077,95.4,92.6,366,365
+"CONC Men's Hotel Program","No clear change",1.185,0.266,5.292,99.5,100,366,365
+"Covenant House Rights of Passage","No clear change",1.233,0.55,2.767,70.2,75.9,366,365
+"Fort York Residence Bedded Program","No clear change",1.317,0.598,2.902,48.6,53.7,366,365
+"Covenant House Residence - Refugee Youths","No clear change",1.321,0.411,4.243,83.8,88.2,117,365
+"Fort York Residence North Hotel Program","No clear change",1.326,0.502,3.504,12,24.1,366,365
+"TSSS - Warming Centre - Scarborough Golf Club Road","No clear change",1.81,0.637,5.14,37.4,61.3,123,168
+"Good Shepherd Barrett House - Men's Program","No clear change",2.018,0.492,8.284,81.7,100,366,365
+"Youth without Shelter Stay In School Program","Full more often",2.382,1.084,5.234,49.5,75.1,366,365
+"Covenant House - Madison House - Refugee Youth","No clear change",2.511,0.673,9.369,62.6,96.7,91,365
+"Downsview Dells Bedded Program","Full more often",2.539,1.11,5.807,17.8,40.9,366,340
+"Scarborough Village Residence Main Program","Full more often",2.889,1.115,7.485,83.6,97.8,366,365

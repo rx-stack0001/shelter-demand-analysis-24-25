@@ -1,0 +1,7 @@
+"version","odds_ratio","low","high","aic"
+"main model",0.5,0.42,0.61,14129
+"only programs that ran in both years",0.51,0.42,0.62,12857
+"no winter programs or overflow space",0.5,0.41,0.62,12347
+"three likely renamed programs joined",0.51,0.42,0.61,14125
+"main model refit on 200 resamples of whole programs",0.5,0.41,0.59,NA
+"plain binomial, every night independent",0.46,0.44,0.48,25707
